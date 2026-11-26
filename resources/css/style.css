@@ -139,3 +139,28 @@ h2,h3,h4{
 .navbarButton:active{
     box-shadow: inset 2px 2px 6px var(--primary); 
 }
+
+/* SEZIONE CONTATORI */
+
+.stats-image{
+    width: 500px;
+}
+
+.stats-card{
+    background-color: var(--teriatry);
+    padding: 20px;
+    border-radius: 20px;
+    border-left: 4px solid var(--accent);
+    transition: 0.4s;
+}
+
+.stats-card:hover{
+    box-shadow: 0px 0px 20px var(--accent);
+    transform: translateX(8px);
+}
+
+.increment-number{
+    font-size:48px;
+    font-weight: bold;
+    color:var(--accent);
+}
