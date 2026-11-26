@@ -80,6 +80,7 @@ h2,h3,h4{
     background: url("../../public/media/headerDesktop.png");
     background-size:cover;
     background-position: center;
+    background-attachment: fixed;
 }
 
 .title{
@@ -99,4 +100,37 @@ h2,h3,h4{
         background-size: cover;
         background-position: center;
     }
+}
+
+/* NAVBAR */
+.nav-link{
+    color:var(--grey);
+    font-weight: bold;
+    margin-left: 10px;
+    transition: 0.4s;
+}
+
+.navbar{
+    box-shadow: 1px 1px 20px var(--grey);
+}
+
+.nav-link:hover{
+    color:var(--accent);
+    filter: drop-shadow(2px 2px 3px var(--accent));
+    transform: translateY(-6px);
+}
+
+.logoBlack, .logoGrey{
+    width:60px;
+}
+
+.navbarButton{
+    background-color:var(--cta);
+    color:var(--primary);
+    border-radius: 10px;
+    border: none;
+}
+
+.navbarButton:active{
+    box-shadow: inset 2px 2px 6px var(--primary); 
 }
