@@ -43,6 +43,10 @@
     background-color: var(--teriatry);
 }
 
+.bg-gsGrey{
+    background-color: var(--grey);
+}
+
 .bg-gsAccent{
     background-color: var(--accent);
 }
@@ -112,6 +116,7 @@ h2,h3,h4{
 
 .navbar{
     box-shadow: 1px 1px 20px var(--grey);
+    transition: 0.5s;
 }
 
 .nav-link:hover{
