@@ -1,0 +1,52 @@
+:root{
+    --primary: #171A21;
+    --secondary: #1B2838;
+    --teriatry: #2A475E;
+    --accent: #66C0F4;
+    --grey: #C7D5E0;
+    --cta: #A4D007;
+}
+
+/* classi dei testi */
+
+.text-gsPrimary {
+    color: var(--primary);
+}
+
+.text-gsSecondary{
+    color:var(--secondary);
+}
+
+.text-gsTeriatry{
+    color: var(--teriatry);
+}
+
+.text-gsAccent{
+    color: var(--accent);
+}
+
+.text-gsCta{
+    color: var(--cta);
+}
+
+/* classi dei background */
+
+.bg-gsPrimary {
+    background-color: var(--primary);
+}
+
+.bg-gsSecondary{
+    background-color:var(--secondary);
+}
+
+.bg-gsTeriatry{
+    background-color: var(--teriatry);
+}
+
+.bg-gsAccent{
+    background-color: var(--accent);
+}
+
+.bg-gsCta{
+    background-color: var(--cta);
+}
