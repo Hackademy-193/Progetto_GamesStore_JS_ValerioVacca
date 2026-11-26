@@ -50,3 +50,53 @@
 .bg-gsCta{
     background-color: var(--cta);
 }
+
+/* altre regole generali */
+
+body{
+     font-family: "Open Sans", sans-serif;
+     background-color:var(--secondary);
+     color: var(--grey);
+}
+
+@font-face{
+    font-family:"GoodTimes";
+    src: url("../../public/media/GoodTimes.otf");
+}
+
+h1{
+    font-family: "GoodTimes";
+}
+
+h2,h3,h4{
+    font-family: "Roboto Condensed", sans-serif;
+}
+
+
+/* Header */
+
+.header{
+    height: 100vh;
+    background: url("../../public/media/headerDesktop.png");
+    background-size:cover;
+    background-position: center;
+}
+
+.title{
+    font-size: 6vh;
+    text-align:center;
+    background-image: url("../../public/media/titleEffect.gif");
+    background-position: contain;
+    background-clip: text;
+    color: transparent;
+    text-shadow: none;
+    filter: drop-shadow(2px 2px 8px var(--accent));
+}
+
+@media screen and (max-width: 768px){
+    .header{
+        background: url("../../public/media/headerMobile.png");
+        background-size: cover;
+        background-position: center;
+    }
+}
