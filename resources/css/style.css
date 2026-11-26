@@ -61,6 +61,9 @@ body{
      font-family: "Open Sans", sans-serif;
      background-color:var(--secondary);
      color: var(--grey);
+
+     /* solo se ci sono animazioni che sfondano lo schermo */
+     /* overflow-x:hidden; */
 }
 
 @font-face{
