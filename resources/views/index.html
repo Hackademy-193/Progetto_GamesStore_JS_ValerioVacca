@@ -17,10 +17,12 @@
         rel="stylesheet">
 
     <!-- CDN FONTAWESOME -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
 
     <!-- FAVICON -->
-     <link rel="shortcut icon" href="../../public/media/favicon.png" type="image/x-icon">
+    <link rel="shortcut icon" href="../../public/media/favicon.png" type="image/x-icon">
 
     <!-- CSS BOOTSTRAP -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -34,51 +36,54 @@
 
     <!-- INIZIO NAVBAR -->
     <nav id="mainNavbar" class="navbar navbar-expand-lg bg-gsPrimary position-fixed w-100 z-1">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">
-        <img class="logoGrey" src="../../public/media/logoGrey.png" alt="">
-        <img class="logoBlack d-none" src="../../public/media/logoBlack.png" alt="">
-    </a>
-    <button class="navbar-toggler navbarButton" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="fa-solid fa-gamepad"></i>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item">
-          <a class="nav-link" aria-current="page" href="#">Home</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Games</a>
-        </li>
-      </ul>
-      <form class="d-flex" role="search">
-        <input class="form-control me-2" type="search" placeholder="Cerca Giochi" aria-label="Search"/>
-        <button class="navbarButton" type="submit">
-            <i class="fa-solid fa-magnifying-glass"></i>
-        </button>
-      </form>
-    </div>
-  </div>
-</nav>
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img class="logoGrey" src="../../public/media/logoGrey.png" alt="">
+                <img class="logoBlack d-none" src="../../public/media/logoBlack.png" alt="">
+            </a>
+            <button class="navbar-toggler navbarButton" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-gamepad"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="./annunci.html">Games</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Cerca Giochi" aria-label="Search" />
+                    <button class="navbarButton" type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
     <!-- FINE NAVBAR -->
 
 
     <!-- INIZIO HEADER -->
-        <header class="container-fluid">
-            <div class="row header">
-                <div class="col-12 d-flex justify-content-center align-items-center">
-                    <h1 class="title">Games Store</h1>
-                </div>
+    <header class="container-fluid">
+        <div class="row header">
+            <div class="col-12 d-flex justify-content-center align-items-center">
+                <h1 class="title">Games Store</h1>
             </div>
-        </header>
+        </div>
+    </header>
     <!-- FINE HEADER -->
 
     <!-- INIZIO SEZIONE CONTATORI -->
-     <section class="container my-5">
+    <section class="container my-5">
         <div class="row align-items-center">
 
             <div class="col-12 col-lg-6">
-                <img data-aos="fade-right" data-aos-duration="3000" class="stats-image img-fluid" src="../../public/media/joypad.png" alt="">
+                <img data-aos="fade-right" data-aos-duration="3000" class="stats-image img-fluid"
+                    src="../../public/media/joypad.png" alt="">
             </div>
 
             <div class="col-12 col-lg-6">
@@ -91,16 +96,16 @@
                     <p>Giocatori soddisfatti</p>
                 </div>
                 <div class="stats-card my-3" data-aos="flip-up">
-                     <span id="secondSpan" class="increment-number">0</span>
-                     <p>Giochi venduti</p>
+                    <span id="secondSpan" class="increment-number">0</span>
+                    <p>Giochi venduti</p>
                 </div>
                 <div class="stats-card" data-aos="flip-up">
-                    <span id="thirdSpan" class="increment-number">0</span> 
+                    <span id="thirdSpan" class="increment-number">0</span>
                     <p>Recensioni</p>
                 </div>
             </div>
         </div>
-     </section>
+    </section>
     <!-- FINE SEZIONE CONTATORI -->
 
     <!-- JS BOOTSTRAP -->
@@ -109,11 +114,11 @@
         crossorigin="anonymous"></script>
 
     <!-- CDN AOS JS -->
-     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 
-     <script>
+    <script>
         AOS.init();
-     </script>
+    </script>
 
     <!-- JS CUSTOM -->
     <script src="../js/script.js"></script>
